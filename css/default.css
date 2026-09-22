@@ -282,6 +282,33 @@ ul ul, ul ol, ol ul, ol ol {
   min-width: 80px;
 }
 
+.gtm-result {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.gtm-cover {
+  flex: 0 0 90px;
+}
+
+.gtm-result img {
+  width: 90px;
+  height: 140px;
+  margin: 0;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+}
+
+.gtm-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.gtm-result p:last-child {
+  margin-bottom: 0;
+}
+
 .header {
   display: flex;
   align-items: flex-end;
@@ -695,6 +722,15 @@ sup a:hover, sub a:hover {
 
   .section-label {
     text-align: center;
+  }
+
+  .gtm-result {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gtm-copy {
+    width: 100%;
   }
 
   .tui-post-meta p {
