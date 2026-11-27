@@ -1,0 +1,21 @@
+<div class="tui-box tui-standalone">
+  <div class="tui-titlebar">[ jackie@blog: ~/media ]</div>
+  <p>[i] things i've been reading, watching, playing, and listening to.</p>
+  <div class="tui-divider"></div>
+  <ul class="tui-filelist">
+    $for(shelves)$
+    <li><a href="#$kind$"><span class="tui-filename">$kind$/</span><span class="tui-filedate">$count$</span></a></li>
+    $endfor$
+  </ul>
+</div>
+
+$for(shelves)$
+<div class="tui-box tui-standalone tui-recent" id="$kind$">
+  <div class="tui-titlebar">[ ~/media/$kind$ ]</div>
+  <ul class="tui-filelist">
+    $for(entries)$
+    <li><a$if(link)$ href="$link$"$endif$><span class="tui-filename">$title$</span>$if(creator)$<span class="tui-filedate">$creator$</span>$endif$</a></li>
+    $endfor$
+  </ul>
+</div>
+$endfor$
